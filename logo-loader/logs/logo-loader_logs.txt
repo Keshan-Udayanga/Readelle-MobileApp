@@ -1,0 +1,14 @@
+Export Kit Log
+Frame: logo-loader (408x916)
+Exported: logo-loader (FRAME)
+Exported text: Readelle
+  Text content: "Readelle"
+  Font: Quicksand
+Exported: Readelle (TEXT)
+Exported text: A beautiful place or companion for reading
+  Text content: "A beautiful place or companion for reading"
+  Font: Quicksand
+Exported: A beautiful place or companion for reading (TEXT)
+Total exported layers: 3
+Fonts used: Quicksand:Bold
+Export complete.

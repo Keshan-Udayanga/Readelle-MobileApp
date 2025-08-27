@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Readelle</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="topic">Readelle</string>
+    <string name="subTopic">A beautiful place or companion for reading</string>
+    <string name="hiMsg">Hello, Keshan Udayanga</string>
+    <string name="addBookMsg">Add your book here ... </string>
+
+    <!-- main page -->
+    <string name="novel">Novel</string>
+    <string name="shortStories">Short Stories</string>
+    <string name="translated">Translated</string>
+    <string name="love">Love Stories</string>
+    <string name="edu">Educational</string>
+
+
+    <!--    on boarding page 1-->
+    <string name="onboarding_1"> Fall in Love with Every Page </string>
+    <string name="onboarding_1_sub"> Browse thousands of novels, short stories, and series — anytime, anywhere. </string>
+
+    <!--    on boarding page 2-->
+    <string name="onboarding_2">  Become a Writer Today </string>
+    <string name="onboarding_2_sub"> Write your stories, publish with a click, and share them with the world. </string>
+
+    <!--    login page-->
+    <string name="uName">  Username </string>
+    <string name="uName_hint">  Enter User Name </string>
+    <string name="pwd">  Password </string>
+    <string name="pwd_hint">  Enter Password </string>
+    <string name="fgtPwd">  Forget password? </string>
+    <string name="create_acc">  Create an Account </string>
+
+    <!--    profile page-->
+    <string name="name">  Keshan Udayanga </string>
+    <string name="email">  lmkeshanudayanga.com </string>
+    <string name="favorites">  Favorites </string>
+    <string name="downlaods">  Downloads </string>
+    <string name="posts">  Your Posts </string>
+    <string name="notify">  Notification </string>
+    <string name="feedback">  Feedbacks </string>
+    <string name="logout">  Log-out </string>
+    <!-- progress title -->
+    <string name="progTitle">  Your reading progress on this week </string>
+
+    <!--    profile page-->
+    <string name="b1">  Book 1 </string>
+    <string name="b2">  Book 2 </string>
+    <string name="b3">  Book 3 </string>
+    <string name="b4">  Book 4 </string>
+    <string name="b5">  Book 5 </string>
+    <string name="b6">  Book 6 </string>
+    <string name="b7">  Book 7 </string>
+    <string name="b8">  Book 8 </string>
+
+
+</resources>

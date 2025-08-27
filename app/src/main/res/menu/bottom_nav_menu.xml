@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/homeicon"
+        android:title="Add" />
+
+    <item
+        android:id="@+id/nav_favorite"
+        android:icon="@drawable/heart"
+        android:title="Favorite" />
+
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@drawable/plus"
+        android:color="#ffffff"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_reviews"
+        android:icon="@drawable/feedback_review"
+        android:title="Reviews" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/user"
+        android:title="Profile" />
+
+
+</menu>

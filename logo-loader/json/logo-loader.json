@@ -1,0 +1,56 @@
+{
+  "name": "logo-loader",
+  "path": "forReport/logo-loader/",
+  "info": {
+    "description": "Normal",
+    "file": "logo-loader",
+    "date": "2025-08-19T14:10:05.671Z",
+    "title": "",
+    "author": "",
+    "keywords": "",
+    "generator": "Export Kit v1.2.8"
+  },
+  "layers": [
+    {
+      "type": "image",
+      "name": "logo-loader",
+      "x": -185,
+      "y": 4083,
+      "width": 408,
+      "height": 916,
+      "src": "../skins/forReport/logo-loader.png"
+    },
+    {
+      "type": "text",
+      "font": "Quicksand-Bold",
+      "weight": 700,
+      "style": "Bold",
+      "size": 2,
+      "color": "0x000000",
+      "text": "Readelle",
+      "justification": "left",
+      "name": "Readelle",
+      "lineHeight": "auto",
+      "x": 199,
+      "y": 500,
+      "width": 9,
+      "height": 3
+    },
+    {
+      "type": "text",
+      "font": "Quicksand-Bold",
+      "weight": 700,
+      "style": "Bold",
+      "size": 2,
+      "color": "0x000000",
+      "text": "A beautiful place or companion for reading",
+      "justification": "center",
+      "name": "A beautiful place or companion for reading",
+      "lineHeight": "auto",
+      "x": 151,
+      "y": 582,
+      "width": 105,
+      "height": 6
+    }
+  ]
+}

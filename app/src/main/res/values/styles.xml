@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dates (numbers) in black -->
+    <style name="CalendarDateTextBlack" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <!-- Week day letters (S, M, T...) in red -->
+    <style name="CalendarWeekDayRed" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

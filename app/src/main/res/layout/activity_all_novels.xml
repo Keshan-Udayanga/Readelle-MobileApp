@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary"
+    tools:context=".add_new_book_page">
+
+    <!-- Top background circle -->
+    <View
+        android:id="@+id/topCircle1"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:background="@drawable/backgroud_circle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:translationY="20dp"/>
+
+    <View
+        android:id="@+id/topCircle2"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:background="@drawable/backgroud_circle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:translationY="40dp"/>
+
+    <!-- Bottom background circle -->
+    <View
+        android:id="@+id/bottomCircle1"
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:background="@drawable/backgroud_circle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <View
+        android:id="@+id/bottomCircle2"
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:background="@drawable/backgroud_circle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:translationY="20dp"/>
+
+    <!-- Back Button -->
+    <ImageButton
+        android:id="@+id/backBtn"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/angle_left"
+        android:backgroundTint="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif-black"
+        android:shadowColor="@color/black"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="3"
+        android:text="Readelle"
+        android:textColor="@color/black"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Section Title -->
+    <TextView
+        android:id="@+id/sectionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="30dp"
+        android:text="@string/novel"
+        android:textSize="24sp"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appTitle" />
+
+    <!-- Divider Line -->
+    <View
+        android:id="@+id/dividerLine"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_marginTop="8dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        app:layout_constraintTop_toBottomOf="@id/sectionTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Scrollable Grid -->
+    <ScrollView
+        android:id="@+id/bookScroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/sectionTitle"
+        app:layout_constraintBottom_toTopOf="@id/bottomNav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <GridLayout
+            android:id="@+id/bookGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="25dp">
+
+            <!-- Book 1 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book1_img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book1_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b1"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Book 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book2_img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book2_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b2"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Repeat same pattern for Book 3 -->
+            <!-- Book 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book23img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book3_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b3"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Book 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book4_img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book4_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b4"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Book 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book5_img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book5_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b5"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Book 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book6_img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book6_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b6"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+            <!-- Book 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:gravity="center"
+                android:background="@drawable/rounded_edit_text"
+                android:backgroundTint="@color/secondary"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="30dp">
+
+                <ImageView
+                    android:id="@+id/book7_img"
+                    android:layout_width="130dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/book_img_1" />
+
+                <TextView
+                    android:id="@+id/book7_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/b7"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+            </LinearLayout>
+
+        </GridLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bottom_nav"
+        app:backgroundTint="#F2EAEA"
+        app:itemIconTint="@color/black"
+        app:itemTextColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:menu="@menu/bottom_nav_menu"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
